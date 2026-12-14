@@ -266,6 +266,10 @@ a {
   align-items: center;
 }
 
+.hero-layout:not(:has(.map-stage-wrap)) {
+  grid-template-columns: 1fr;
+}
+
 .hero-copy {
   display: flex;
   flex-direction: column;
